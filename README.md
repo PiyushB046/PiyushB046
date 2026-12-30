@@ -108,6 +108,24 @@ Team project for a Ministry of Steel problem statement · turns satellite images
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### `NAAC Tracker`
+**Evidence Verification Platform for University Accreditation**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=fff)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
+![Celery](https://img.shields.io/badge/Celery_Redis-37814A?style=flat-square&logo=celery&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
+
+Team project · links every number a university reports for NAAC, NIRF and ABET to a real document · checks records against Crossref, DataCite, ORCID and OpenAlex · reads uploaded evidence with OCR · single sign-on · about 150,000 lines of code and 1,800+ automated tests
+
+<sub>Private repository</sub>
+
+</td>
+</tr>
 </table>
 
 ---
@@ -148,7 +166,6 @@ Asks whether more complex images make the brain work harder, using fMRI scans fr
 | [CIN Checker](https://piyushb046.github.io/cin-checker/) | Decodes lists of Indian company numbers (CIN and LLPIN) | `JavaScript` |
 | [CivicShield AI](https://github.com/PiyushB046/civicshieldai) | Team project: multi-hazard disaster monitoring, risk scoring and alerts | `React` `Node.js` `FastAPI` |
 | [FactSarkar](https://github.com/PiyushB046/FactSarkar) | Team project: checks claims against published fact-checks, in 8 languages | `Python` `Streamlit` |
-| NAAC Tracker | Team project: verifies the evidence behind university accreditation reports (private) | `Django` `Next.js` |
 
 ---
 
