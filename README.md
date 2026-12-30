@@ -123,10 +123,10 @@ Team project for a Ministry of Steel problem statement · turns satellite images
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=fff)
+![XGBoost](https://img.shields.io/badge/XGBoost-1f6f8b?style=flat-square)
 ![fMRI](https://img.shields.io/badge/BOLD5000_fMRI-203a43?style=flat-square)
 
-Asks whether more complex images make the brain work harder, using fMRI scans from the public BOLD5000 dataset · compares Random Forest, SVM and a neural network
+Asks whether more complex images make the brain work harder, using fMRI scans from the public BOLD5000 dataset · compares machine learning models, including XGBoost and Random Forest
 
 [`Read on IEEE Xplore`](https://ieeexplore.ieee.org/document/11710421)
 
@@ -172,15 +172,23 @@ Asks whether more complex images make the brain work harder, using fMRI scans fr
 
 ---
 
-### Leadership and Experience
+### Experience
 
-> **Chair** | IEEE Computational Intelligence Society (CIS) Chapter, MIT ADT University
+> **Summer Research Intern** | IEEE TechForGood | Jun 2026 – Jul 2026
+>
+> Built research-driven AI solutions for real-world social problems under IEEE mentorship. **Won the Best Project Award.**
+
+> **AI/ML Summer Intern** | IEEE EMBS Pune Chapter | Jun 2025 – Jul 2025
+>
+> Developed MindMate, an AI-assisted depression screening tool based on the PHQ-9 questionnaire, and worked on AI for healthcare.
+
+---
+
+### Leadership
+
+> **Chair** | IEEE Computational Intelligence Society (CIS) Student Chapter, MIT ADT University
 
 > **Coordinator** | IEEE TechSangam 2025
-
-> **Summer Research Intern** | IEEE TechForGood, 2026
-
-> **AI/ML Summer Intern** | IEEE EMBS Pune Chapter, 2025
 
 ---
 
@@ -188,13 +196,25 @@ Asks whether more complex images make the brain work harder, using fMRI scans fr
 
 | | |
 |:---|:---|
-| **IEEE publication** | Co-author, ICETCI 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11710421) |
-| **Smart India Hackathon 2026** | OreScope, for a Ministry of Steel problem statement |
-| **Best Project Award 2026** | IEEE TechForGood Summer Internship |
+| **IEEE publication** | *Cognitive State Prediction Using Brain Signals and Visual Stimuli Complexity*, ICETCI 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11710421) |
+| **Best Project Award 2026** | IEEE TechForGood Summer Internship Program |
 | **Best Volunteer Award 2025** | IEEE MIT ADT Student Branch |
 | **Registered copyright** | SignMaster, ASL translator (Government of India) |
+| **Proctora in live use** | Team-built exam platform used by 7,000+ students |
+| **PCN Orbit in live use** | Fleet Console managing 300+ university PCs |
+| **Smart India Hackathon 2026** | OreScope, for a Ministry of Steel problem statement |
 
-**Certifications:** Google Data Analytics · Google AI Essentials · IBM Machine Learning
+---
+
+### Certifications
+
+| Certification | Issuer |
+|:---|:---|
+| Claude Code 101 and Claude 101 (2026) | Anthropic |
+| AI Fluency: Framework and Foundations (2026) | Anthropic |
+| Google Data Analytics Professional Certificate | Google |
+| Google AI Essentials | Google |
+| Machine Learning | IBM |
 
 ---
 
