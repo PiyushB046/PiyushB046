@@ -1,54 +1,229 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Piyush Bavane" />
+<!-- HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,55:203a43,100:2c7a7b&height=220&section=header&text=Piyush%20Bavane&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%20|%20%20Data%20Analytics%20%20|%20%20Full-Stack%20Products&descSize=16&descColor=9fe3dd&descAlignY=56&animation=fadeIn" width="100%" alt="Piyush Bavane"/>
 
-<h3>Turning ideas into working software. Always learning, always shipping.</h3>
+<!-- TYPING -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=2C9A94&center=true&vCenter=true&repeat=true&width=680&height=45&lines=Published+in+IEEE+Xplore+(ICETCI+2026);Proctora%3A+exams+for+7%2C000%2B+students;PCN+Orbit%3A+one+PC%2C+many+workstations;Smart+India+Hackathon+2026+%7C+OreScope;Chair%2C+IEEE+CIS+Chapter+%40+MIT+ADT" alt="Typing intro"/>
+
+<br/>
+
+[![IEEE Paper](https://img.shields.io/badge/IEEE_Paper-0f2027?style=flat-square&logo=ieee&logoColor=9fe3dd)](https://ieeexplore.ieee.org/document/11710421)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2027?style=flat-square)](https://www.linkedin.com/in/piyush-b-739a6b250)
+[![Gmail](https://img.shields.io/badge/Gmail-0f2027?style=flat-square&logo=gmail&logoColor=9fe3dd)](mailto:piyushbavane0416@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=PiyushB046&style=flat-square&color=2c7a7b&label=Profile+Views&labelColor=0f2027" alt="Profile views"/>
+
+<br/><br/>
+
+<!-- HIGHLIGHTS -->
+<table>
+<tr>
+<td align="center" width="25%"><h3>IEEE</h3><b>Published Author</b><br/><sub>ICETCI 2026, IEEE Xplore</sub></td>
+<td align="center" width="25%"><h3>7,000+</h3><b>Students</b><br/><sub>examined on Proctora</sub></td>
+<td align="center" width="25%"><h3>SIH 2026</h3><b>Smart India Hackathon</b><br/><sub>OreScope, Ministry of Steel</sub></td>
+<td align="center" width="25%"><h3>Chair</h3><b>IEEE CIS Chapter</b><br/><sub>MIT ADT University</sub></td>
+</tr>
+</table>
 
 </div>
 
-## About me
+---
 
-- 🎓 Student who learns best by building things
-- 💻 I enjoy turning ideas into working software, from quick prototypes to full apps
-- 🧠 Curious about AI and machine learning, and always picking up something new
-- 🏆 Hackathon builder (Smart India Hackathon and others)
-- 🤝 Open to collaborating on interesting projects
+### About Me
 
-## Tech stack
+Final-year Computer Science student (AI and Data Analytics) at **MIT ADT University, Pune**, graduating 2027. I build AI and software products that people actually use.
+
+- Worked on **[Proctora](https://proctora.app/)** (formerly ExamOne), the exam platform MIT ADT University uses for its exams
+- Built **[PCN Orbit](https://orbit.planetarycomputenetwork.online/)**, which turns one Windows PC into several complete desks
+- Currently building **Campus Watch**, AI video analytics for the CCTV cameras a campus already has
+- Co-authored an **IEEE paper** on predicting cognitive state from brain scans
+- **Chair** of the IEEE Computational Intelligence Society chapter at MIT ADT
+
+---
+
+### Products
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [`Proctora`](https://proctora.app/) (formerly ExamOne)
+**AI-Graded Proctored Exam Platform**
+
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
+![Qwen](https://img.shields.io/badge/Qwen_2.5_14B-412991?style=flat-square)
+
+Team project · used by MIT ADT University, 7,000+ students examined · self-hosted LLM marks written answers and sends unsure marks to a human · student code runs in a Judge0 sandbox · locked-down exam client for lab PCs
+
+[`Visit Proctora`](https://proctora.app/)
+
+</td>
+<td width="50%" valign="top">
+
+#### [`PCN Orbit`](https://orbit.planetarycomputenetwork.online/)
+**One PC, Many Workstations**
+
+![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=fff)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
+![Windows driver](https://img.shields.io/badge/Kernel_Driver-203a43?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
+
+Each desk gets its own monitor, keyboard, mouse, Windows session and storage · custom keyboard and mouse driver · desks repair themselves · Fleet Console manages every lab from one screen · 8 languages · 200+ automated tests
+
+[`Visit PCN Orbit`](https://orbit.planetarycomputenetwork.online/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### `Campus Watch`
+**AI Video Analytics for Existing CCTV** | *In progress*
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
+![DeepStream](https://img.shields.io/badge/NVIDIA_DeepStream-76B900?style=flat-square&logo=nvidia&logoColor=fff)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=fff)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+Plugs into a college's current cameras · tracks where people stand on the floor in 3D · alerts for restricted zones, line crossing, crowding and loitering · video stays on campus, no face recognition
+
+<sub>Private repository</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### `OreScope`
+**Manganese Exploration | Smart India Hackathon 2026**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=fff)
+![XGBoost](https://img.shields.io/badge/XGBoost-1f6f8b?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Sentinel-2](https://img.shields.io/badge/Sentinel--2-203a43?style=flat-square)
+
+Team project for a Ministry of Steel problem statement · turns satellite images and public geology data into ranked drill targets, a 3D ore model and a 90-day output forecast
+
+<sub>Private repository</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+### Research
+
+<table>
+<tr>
+<td valign="top">
+
+#### [`Cognitive State Prediction Using Brain Signals and Visual Stimuli Complexity`](https://ieeexplore.ieee.org/document/11710421)
+**Peer-reviewed paper | IEEE ICETCI 2026 | Co-author**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=fff)
+![fMRI](https://img.shields.io/badge/BOLD5000_fMRI-203a43?style=flat-square)
+
+Asks whether more complex images make the brain work harder, using fMRI scans from the public BOLD5000 dataset · compares Random Forest, SVM and a neural network
+
+[`Read on IEEE Xplore`](https://ieeexplore.ieee.org/document/11710421)
+
+</td>
+</tr>
+</table>
+
+---
+
+### More Projects
+
+| Project | What it does | Tech |
+|:---|:---|:---|
+| [YojanaMitra](https://github.com/PiyushB046/YojanaMitra) | Voice assistant for Maharashtra farmer schemes in Marathi, Hindi and English | `RAG` `Gemini` `Sarvam` |
+| [OfferQuest](https://github.com/PiyushB046/OfferQuest) | Eight AI agents in a pixel office prepare you for one company's interview | `TypeScript` |
+| [PaperPal](https://github.com/PiyushB046/PaperPal) | Finds recent arXiv papers, reads the full PDFs and explains them simply | `Python` `LLMs` |
+| [CardioRisk](https://github.com/PiyushB046/CardioRisk) | Heart disease risk from 13 measurements, with every prediction explained | `XGBoost` `FastAPI` `SHAP` |
+| [MindMate](https://github.com/PiyushB046/mindmate-app) | Mental health companion with a local Llama 3 chatbot and small games | `Streamlit` `Ollama` |
+| [CIN Checker](https://piyushb046.github.io/cin-checker/) | Decodes lists of Indian company numbers (CIN and LLPIN) | `JavaScript` |
+| [CivicShield AI](https://github.com/PiyushB046/civicshieldai) | Team project: multi-hazard disaster monitoring, risk scoring and alerts | `React` `Node.js` `FastAPI` |
+| [FactSarkar](https://github.com/PiyushB046/FactSarkar) | Team project: checks claims against published fact-checks, in 8 languages | `Python` `Streamlit` |
+| NAAC Tracker | Team project: verifies the evidence behind university accreditation reports (private) | `Django` `Next.js` |
+
+---
+
+### Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,rust,cpp,java,r&theme=dark" alt="Python, TypeScript, JavaScript, Rust, C++, Java, R"/>
 
-**AI / ML and backend**
+**AI, ML and backend**
 
-<img src="https://skillicons.dev/icons?i=sklearn,fastapi,flask,nodejs,express&theme=dark" alt="scikit-learn, FastAPI, Flask, Node.js, Express" />
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv,fastapi,django,nestjs,nodejs&theme=dark" alt="scikit-learn, TensorFlow, OpenCV, FastAPI, Django, NestJS, Node.js"/>
 
 **Frontend, data and tools**
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,postgres,supabase,git,github,vscode&theme=dark" alt="React, Tailwind, PostgreSQL, Supabase, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,redis,docker,git&theme=dark" alt="React, Next.js, Tailwind, PostgreSQL, Redis, Docker, Git"/>
 
 </div>
 
-## Projects
+---
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[YojanaMitra](https://github.com/PiyushB046/YojanaMitra)** 🌾 | Marathi voice assistant that helps Maharashtra farmers find and understand government schemes. Bilingual PWA. | Python, RAG, Gemini, Sarvam |
-| **[CardioRisk](https://github.com/PiyushB046/CardioRisk)** ❤️ | Predicts heart disease risk from 13 routine clinical measurements, with leakage-free evaluation and a per-patient explanation of every prediction. | Python, XGBoost, FastAPI, PostgreSQL |
-| **[MindMate](https://github.com/PiyushB046/mindmate-app)** 🧘 | Mental health companion with a local Llama 3 chatbot and small games (trivia, This or That, cognitive reframing) that classify your answers with an ML text model. | Python, Streamlit, scikit-learn, Ollama |
-| **[FactSarkar](https://github.com/PiyushB046/FactSarkar)** 🔎 | Team project: checks a claim against published fact-checks, ranks the matches by semantic similarity, and has an LLM explain the evidence and give a verdict. | Python, Streamlit, sentence-transformers, LLMs |
-| **[CivicShield AI](https://github.com/PiyushB046/civicshieldai)** 🛡️ | Team project: disaster management platform with multi-hazard monitoring, risk analytics and multilingual alerts. | React, Node.js, FastAPI, PostGIS |
-| **NAAC Tracking System** 🎓 | Team project: faculty achievement, evidence-verification and accreditation-reporting platform for Indian higher-education institutions, covering NAAC, NIRF and ABET. Private repo. | Python |
-| **???** 🚧 | Still cooking. More projects are on the way, as soon as I finish arguing with my bugs. | Coffee, curiosity |
+### Leadership and Experience
 
-## Connect
+> **Chair** | IEEE Computational Intelligence Society (CIS) Chapter, MIT ADT University
+
+> **Coordinator** | IEEE TechSangam 2025
+
+> **Summer Research Intern** | IEEE TechForGood, 2026
+
+> **AI/ML Summer Intern** | IEEE EMBS Pune Chapter, 2025
+
+---
+
+### Achievements
+
+| | |
+|:---|:---|
+| **IEEE publication** | Co-author, ICETCI 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11710421) |
+| **Smart India Hackathon 2026** | OreScope, for a Ministry of Steel problem statement |
+| **Best Project Award 2026** | IEEE TechForGood Summer Internship |
+| **Best Volunteer Award 2025** | IEEE MIT ADT Student Branch |
+| **Registered copyright** | SignMaster, ASL translator (Government of India) |
+
+**Certifications:** Google Data Analytics · Google AI Essentials · IBM Machine Learning
+
+---
+
+### GitHub Analytics
 
 <div align="center">
 
-<a href="mailto:piyushbavane0416@gmail.com"><img src="https://img.shields.io/badge/Email-203a43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/piyush-b-739a6b250"><img src="https://img.shields.io/badge/LinkedIn-2c5364?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://streak-stats.demolab.com?user=PiyushB046&theme=dark&hide_border=true&background=0f2027&ring=9fe3dd&fire=2c9a94&currStreakLabel=9fe3dd" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/2c7a7b/PiyushB046" alt="Contribution chart" width="95%"/>
+
+</div>
+
+---
+
+### Education
+
+<div align="center">
+
+**B.Tech, Computer Science and Engineering (AI and Data Analytics)** | MIT Art, Design and Technology University, Pune | Expected 2027
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,55:203a43,100:2c7a7b&height=110&section=footer" width="100%" alt=""/>
 
 </div>
