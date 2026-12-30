@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,55:203a43,100:2c7a7b&height=220&section=header&text=Piyush%20Bavane&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%20|%20%20Data%20Analytics%20%20|%20%20Full-Stack%20Products&descSize=16&descColor=9fe3dd&descAlignY=56&animation=fadeIn" width="100%" alt="Piyush Bavane"/>
+<img src="./header.svg" width="100%" alt="Piyush Bavane"/>
 
 <!-- TYPING -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=2C9A94&center=true&vCenter=true&repeat=true&width=680&height=45&lines=Published+in+IEEE+Xplore+(ICETCI+2026);Proctora%3A+exams+for+7%2C000%2B+students;PCN+Orbit%3A+one+PC%2C+many+workstations;Smart+India+Hackathon+2026+%7C+OreScope;Former+Chair%2C+IEEE+CIS+Chapter+%40+MIT+ADT" alt="Typing intro"/>
@@ -244,6 +244,6 @@ Asks whether more complex images make the brain work harder, using fMRI scans fr
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,55:203a43,100:2c7a7b&height=110&section=footer" width="100%" alt=""/>
+<img src="./footer.svg" width="100%" alt=""/>
 
 </div>
