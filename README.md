@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,55:203a43,100:2c7a7b&height=220&section=header&text=Piyush%20Bavane&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%20|%20%20Data%20Analytics%20%20|%20%20Full-Stack%20Products&descSize=16&descColor=9fe3dd&descAlignY=56&animation=fadeIn" width="100%" alt="Piyush Bavane"/>
 
 <!-- TYPING -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=2C9A94&center=true&vCenter=true&repeat=true&width=680&height=45&lines=Published+in+IEEE+Xplore+(ICETCI+2026);Proctora%3A+exams+for+7%2C000%2B+students;PCN+Orbit%3A+one+PC%2C+many+workstations;Smart+India+Hackathon+2026+%7C+OreScope;Chair%2C+IEEE+CIS+Chapter+%40+MIT+ADT" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=2C9A94&center=true&vCenter=true&repeat=true&width=680&height=45&lines=Published+in+IEEE+Xplore+(ICETCI+2026);Proctora%3A+exams+for+7%2C000%2B+students;PCN+Orbit%3A+one+PC%2C+many+workstations;Smart+India+Hackathon+2026+%7C+OreScope;Former+Chair%2C+IEEE+CIS+Chapter+%40+MIT+ADT" alt="Typing intro"/>
 
 <br/>
 
@@ -21,7 +21,7 @@
 <td align="center" width="25%"><h3>IEEE</h3><b>Published Author</b><br/><sub>ICETCI 2026, IEEE Xplore</sub></td>
 <td align="center" width="25%"><h3>7,000+</h3><b>Students</b><br/><sub>examined on Proctora</sub></td>
 <td align="center" width="25%"><h3>SIH 2026</h3><b>Smart India Hackathon</b><br/><sub>OreScope, Ministry of Steel</sub></td>
-<td align="center" width="25%"><h3>Chair</h3><b>IEEE CIS Chapter</b><br/><sub>MIT ADT University</sub></td>
+<td align="center" width="25%"><h3>Former Chair</h3><b>IEEE CIS Chapter</b><br/><sub>MIT ADT University</sub></td>
 </tr>
 </table>
 
@@ -37,7 +37,7 @@ Final-year Computer Science student (AI and Data Analytics) at **MIT ADT Univers
 - Built **[PCN Orbit](https://orbit.planetarycomputenetwork.online/)**, which turns one Windows PC into several complete desks
 - Currently building **Campus Watch**, AI video analytics for the CCTV cameras a campus already has
 - Co-authored an **IEEE paper** on predicting cognitive state from brain scans
-- **Chair** of the IEEE Computational Intelligence Society chapter at MIT ADT
+- **Former Chair** of the IEEE Computational Intelligence Society chapter at MIT ADT
 
 ---
 
@@ -186,7 +186,7 @@ Asks whether more complex images make the brain work harder, using fMRI scans fr
 
 ### Leadership
 
-> **Chair** | IEEE Computational Intelligence Society (CIS) Student Chapter, MIT ADT University
+> **Former Chair** | IEEE Computational Intelligence Society (CIS) Student Chapter, MIT ADT University
 
 > **Coordinator** | IEEE TechSangam 2025
 
